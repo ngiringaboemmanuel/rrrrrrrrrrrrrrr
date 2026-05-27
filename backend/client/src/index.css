@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, rgba(56, 189, 248, .18), transparent 24%),
+              radial-gradient(circle at bottom left, rgba(236, 72, 153, .18), transparent 22%),
+              #0f172a;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  padding: .75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .75rem;
+  margin-top: .75rem;
+  background: white;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: rgba(34, 211, 238, .8);
+  box-shadow: 0 0 0 4px rgba(34, 211, 238, .12);
+  transform: translateY(-1px);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 .95rem;
+  border-radius: .85rem;
+  font-weight: 600;
+  transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, .18);
+}
+
+.btn:focus-visible {
+  outline: 2px solid rgba(34, 211, 238, .75);
+  outline-offset: 2px;
+}
