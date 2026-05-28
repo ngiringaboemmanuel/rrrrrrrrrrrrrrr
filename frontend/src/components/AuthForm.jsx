@@ -19,7 +19,7 @@ export default function AuthForm({ onAuth } = {}){
   }
 
   return (
-    <div className="max-w-md mx-auto mt-20">
+    <div className="max-w-md mx-auto mt-40">
       <form onSubmit={submit} className="space-y-9 rounded-3xl border border-slate-700 bg-slate-900/80 p-6 shadow-2x ">
         {/* <h2 className="text-xl font-semibold text-cyan-200">{mode === 'login' ? 'Login' : 'Register'}</h2> */}
         {mode === 'register' && (

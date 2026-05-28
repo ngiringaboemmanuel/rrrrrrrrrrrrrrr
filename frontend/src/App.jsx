@@ -6,6 +6,7 @@ import SalesPage from './components/SalesPage'
 import Reports from './components/Reports'
 import AuthForm from './components/AuthForm'
 
+
 function RequireAuth({ token, children }) {
   return token ? children : <Navigate to="/login" replace />
 }
@@ -24,7 +25,7 @@ export default function App(){
         <div className="max-w-6xl mx-auto">
           <div className="mb-6 rounded-3xl border border-slate-700 bg-slate-900/80 p-6 shadow-2xl shadow-slate-950/30 backdrop-blur flex items-center justify-between">
             <div className="w-56">
-              <h1 className="text-4xl font-extrabold tracking-tight text-cyan-300">Sales Record Management</h1>
+              <h1 className="text-4xl font-extrabold text-cyan-300">Sales Record Management</h1>
               <p className="mt-2 text-slate-300">Manage customers, products, invoices, and reports.</p>
             </div>
 
