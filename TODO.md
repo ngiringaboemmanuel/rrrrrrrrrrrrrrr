@@ -1,10 +1,11 @@
 # TODO
 
-- [ ] Require login to access all pages
+- [x] Fix frontend runtime error: `ui/Table.jsx` missing/default export (CustomersPage import failure)
+- [x] Ensure `ui/Table.jsx` is used consistently (avoid naming conflicts with `components/Table.jsx`)
+- [x] Fix CustomersPage: match frontend form fields with backend model (customerNumber, telephone)
+- [x] Add PUT and DELETE routes to sales.js backend
+- [x] Start backend and frontend dev servers
 
-- [x] Add daily, weekly and monthly reports UI + route
-  - [x] Update `backend/client/src/components/Reports.jsx` to fetch/show daily, weekly, monthly
-  - [x] Wire `Reports` page into `backend/client/src/App.jsx` (nav + protected route)
-  - [ ] Manual test: login → Reports page → totals show correctly
-
+- [ ] Open browser to verify UI loads without module errors
+- [ ] Fix any remaining API/runtime errors surfaced in console
 

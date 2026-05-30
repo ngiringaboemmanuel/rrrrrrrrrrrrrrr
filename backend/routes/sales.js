@@ -37,4 +37,20 @@ router.get('/:id', async (req, res) => {
   res.json(s);
 });
 
+router.put('/:id', async (req, res) => {
+  try {
+    const { items = [], customer, invoiceNumber, salesDate, paymentMethod } = req.body;
+    const totalAmount = items.reduce((s, it) => s + (it.quantity * it.unitPrice), 0);
+    const sale = await Sale.findByIdAndUpdate(req.params.id, { invoiceNumber, salesDate, paymentMethod, totalAmount, customer, items }, { new: true });
+    res.json(sale);
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
+});
+
+router.delete('/:id', async (req, res) => {
+  await Sale.findByIdAndDelete(req.params.id);
+  res.status(204).end();
+});
+
 module.exports = router;
